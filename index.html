@@ -1,0 +1,38 @@
+<!doctype html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="./output.css" rel="stylesheet">
+    <title>Mini Slider</title>
+</head>
+
+<body
+    class="bg-gradient-to-br from-amber-50 via-amber-100 to-yellow-200 font-sans flex justify-center items-center min-h-screen">
+
+    <div class="relative   rounded-3xl p-6   w-[900px] h-[600px] flex flex-col items-center justify-center">
+        <!-- Image Container -->
+        <img id="sliderImage" src="img (1).jpg" alt="Slider Image"
+            class="w-[900px] h-[350px] object-cover rounded-2xl border-4 border-amber-400 shadow-lg transition-all duration-700 ease-in-out">
+
+        <!-- Navigation Buttons -->
+        <div class="absolute inset-0 flex justify-between items-center px-4">
+            <button id="prevBtn"
+                class="text-4xl bg-transparent hover:bg-amber-500 text-white font-bold px-4 py-2 rounded-full shadow-md transition-all duration-300 hover:scale-110">
+                &#10094;
+            </button>
+
+            <button id="nextBtn"
+                class="text-4xl bg-transparent hover:bg-amber-500 text-white font-bold px-4 py-2 rounded-full shadow-md transition-all duration-300 hover:scale-110">
+                &#10095;
+            </button>
+        </div>
+    </div>
+
+
+
+    <script src="script.js"></script>
+</body>
+
+</html>
